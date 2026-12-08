@@ -7,12 +7,12 @@ guidance: GUIDANCE.md
 
 options:
 - version: '1.31'
-  tag: 1.31-r29
-  digest: sha256:4e35d479aac234edb5df240b4542fe52d1f2503cf64007ba0c2d441038da7f29
+  tag: 1.31-r30
+  digest: sha256:5a130e572e9e5db90d3138df5bfd9b21ec583e5bb61df06c2d5b36ec68888522
   default: true
 - version: '1.30'
-  tag: 1.30-r29
-  digest: sha256:14f902760bd97b75119472ce7e08bb7f220e8a01f2b4652c6e766b564297bde6
+  tag: 1.30-r30
+  digest: sha256:659424756389c9731e633e6492f10384addb20bb90f77c3a6eebf8610b1f9484
 links:
 - name: backend
   title: Backend
